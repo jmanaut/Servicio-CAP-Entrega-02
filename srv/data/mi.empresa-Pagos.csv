@@ -1,0 +1,9 @@
+ID;cliente_ID;fecha;importe;moneda;metodo
+1;1;2026-10-05;1250.50;EUR;Transferencia
+2;1;2026-11-05;980.00;EUR;Transferencia
+3;2;2026-10-15;3400.75;EUR;Recibo
+4;2;2026-11-15;2875.20;EUR;Recibo
+5;3;2026-09-30;450.00;EUR;Tarjeta
+6;4;2026-11-02;1620.40;EUR;Transferencia
+7;5;2026-10-20;760.90;EUR;Tarjeta
+8;5;2026-11-20;1105.35;EUR;Transferencia

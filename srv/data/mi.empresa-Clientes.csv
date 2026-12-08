@@ -1,0 +1,6 @@
+ID;nombre;email;ciudad;estado
+1;Droguería López;compras@drogerialopez.es;Madrid;Habilitado
+2;Supermercados Norte;admin@supernorte.es;Bilbao;Habilitado
+3;Ferretería Central;info@ferrecentral.es;Valencia;Deshabilitado
+4;Hogar y Limpieza SL;pedidos@hogarlimpieza.es;Sevilla;Habilitado
+5;Distribuciones Galicia;contacto@disgalicia.es;A Coruña;Habilitado
