@@ -5,7 +5,10 @@
   "dependencies": {
     "@sap/cds": "^10",
     "@sap/xssec": "^4",
-    "@cap-js/sqlite": "^3"
+    "@cap-js/sqlite": "^3",
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4",
+    "@sap-cloud-sdk/resilience": "^4"
   },
   "devDependencies": {
     "@sap/cds-dk": "^10",
@@ -25,7 +28,13 @@
             "url": ":memory:"
           }
         },
-        "auth": "mocked"
+        "auth": "mocked",
+        "Northwind": {
+          "credentials": {
+            "url": "https://services.odata.org",
+            "path": "/V2/Northwind/Northwind.svc"
+          }
+        }
       },
       "[production]": {
         "db": {
@@ -34,8 +43,19 @@
             "url": ":memory:"
           }
         },
-        "auth": "xsuaa"
-      }
+        "auth": "xsuaa",
+        "Northwind": {
+          "credentials": {
+            "destination": "Northwind_OData_V2",
+            "path": "/V2/Northwind/Northwind.svc"
+          }
+        }
+      },
+      "Northwind": {
+        "kind": "odata-v2",
+        "model": "srv/external/Northwind"
+      },
+      "destinations": true
     }
   },
   "workspaces": [
